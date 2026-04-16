@@ -1,0 +1,19 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "youtube-transcript-crawler"
+version = "0.1.0"
+description = "Crawl a YouTube channel and export per-video and master Markdown transcripts with timelines."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "questionary>=2.0.1",
+  "yt-dlp>=2024.10.0",
+  "youtube-transcript-api>=1.2.0",
+  "requests>=2.32.0",
+]
+
+[project.scripts]
+youtube-transcript-crawler = "youtube_transcript_crawler.cli:main"
